@@ -92,6 +92,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 ## Encrypted Messaging and Secure Chat
 
 - [Briar](https://briarproject.org/) - Peer-to-peer messaging designed for censorship resistance and offline scenarios.
+- [Btwinus](https://btwinus.com/) - Open-source, browser-only encrypted chat between two people from a shareable link, with no account, install, or server.
 - [Element](https://element.io/) - Matrix client for end-to-end encrypted personal and team chat.
 - [Jami](https://jami.net/) - Peer-to-peer voice, video, and messaging app.
 - [Matrix](https://matrix.org/) - Open protocol for decentralized, end-to-end encrypted communication.
