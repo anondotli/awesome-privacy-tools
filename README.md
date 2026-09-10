@@ -267,6 +267,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [JustDeleteMe](https://justdeleteme.xyz/) - Directory of account deletion links and difficulty ratings.
 - [Mozilla Monitor](https://monitor.mozilla.org/) - Breach alerts and exposure guidance from Mozilla.
 - [Paperweight](https://www.paperweight.email/) - Mass email unsubscribe, and data deletion tool.
+- [PasteGuard](https://pasteguard-exp2.netlify.app/) - Client-side browser scanner that checks text for API keys, tokens, and PII before pasting into AI chats. Pure browser; nothing is uploaded.
 - [Simple Opt Out](https://simpleoptout.com/) - Directory of opt-out links for data sharing and marketing programs.
 - [Terms of Service; Didn't Read](https://tosdr.org/) - Summaries and ratings for online terms and privacy policies.
 - [TrustYourWebsite](https://trustyourwebsite.com/) - Automated GDPR and cookie compliance scanner for EU and UK small business websites. Free risk score, €2.50 full report, €9.99 premium multi-page scan.
