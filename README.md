@@ -224,6 +224,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 - [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser) - Android app for removing image metadata.
 - [ExifTool](https://exiftool.org/) - Read, write, and remove metadata from media files.
+- [Face Mosaic](https://haixiansheng.github.io/face-mosaic/en/) - Browser-based tool that blurs faces in photos locally, without uploading images to a server.
 - [ImageOptim](https://imageoptim.com/mac) - Image optimizer for macOS that can remove metadata.
 - [Immich](https://immich.app/) - Self-hosted photo and video backup solution.
 - [MAT2](https://0xacab.org/jvoisin/mat2) - Metadata anonymization toolkit.
