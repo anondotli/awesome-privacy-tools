@@ -296,6 +296,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [Security Planner](https://securityplanner.consumerreports.org/) - Personalized security and privacy recommendations.
 - [Surveillance Self-Defense](https://ssd.eff.org/) - EFF guide for safer communication, devices, and accounts.
 - [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) - Principles for identifying and reducing security risks.
+- [XChat Directory](https://xchat.directory/) - Independent directory of encrypted messengers with long-form reviews and comparisons of Signal, Threema, Wire, Session, WhatsApp, XChat, and more.
 
 ## More Awesome Lists
 
