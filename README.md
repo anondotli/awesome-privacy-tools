@@ -257,6 +257,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 ## Privacy Checkers, Breach Monitoring, and Data Removal
 
+- [Benchvale password strength checker](https://benchvale.com/dev/password-strength) - Shows in the browser how guessable a password is, and what a generated password of the same shape would be worth.
 - [BrowserLeaks](https://browserleaks.com/) - Browser privacy and fingerprinting test suite.
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - EFF browser tracking and fingerprinting test.
 - [DeleteMe](https://joindeleteme.com/) - Paid service for removing personal data from data broker sites.
