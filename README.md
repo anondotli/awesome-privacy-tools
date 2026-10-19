@@ -257,6 +257,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 ## Privacy Checkers, Breach Monitoring, and Data Removal
 
+- [Arqam360 Compliance Scanner](https://arqam360.com/scan) - Free website scan that lists cookies and third-party trackers loading before a visitor consents and checks Google Consent Mode v2 signals, for sites under Saudi and UAE data protection law; English and Arabic.
 - [BrowserLeaks](https://browserleaks.com/) - Browser privacy and fingerprinting test suite.
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - EFF browser tracking and fingerprinting test.
 - [DeleteMe](https://joindeleteme.com/) - Paid service for removing personal data from data broker sites.
