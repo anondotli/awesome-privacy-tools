@@ -226,6 +226,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [ExifTool](https://exiftool.org/) - Read, write, and remove metadata from media files.
 - [ImageOptim](https://imageoptim.com/mac) - Image optimizer for macOS that can remove metadata.
 - [Immich](https://immich.app/) - Self-hosted photo and video backup solution.
+- [lossless-metadata](https://github.com/fazal-bhinder/lossless-metadata) - TypeScript library that strips EXIF, GPS, XMP, IPTC and C2PA metadata from images and MP4/MOV without re-encoding, then re-parses the output to confirm nothing was left.
 - [MAT2](https://0xacab.org/jvoisin/mat2) - Metadata anonymization toolkit.
 - [PDF Metadata Remover](https://intabtools.com/pdf/pdf-metadata-remover) - Removes author, producer, and XMP metadata from PDF files by rewriting the document in the browser; the file never leaves the tab.
 - [Scrambled Exif](https://gitlab.com/juanitobananas/scrambled-exif) - Android app for removing EXIF metadata before sharing images.
