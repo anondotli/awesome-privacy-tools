@@ -248,6 +248,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 ## Privacy-Friendly Analytics and Developer Tools
 
 - [Fathom Analytics](https://usefathom.com/) - Privacy-focused website analytics without invasive tracking.
+- [Globatics](https://globatics.live/) - Paid, hosted real-time web analytics shown on a globe, cookieless by default, with no stored IP addresses and audience data kept in the EU.
 - [GoatCounter](https://www.goatcounter.com/) - Open-source, privacy-friendly web analytics.
 - [Matomo](https://matomo.org/) - Open-source analytics platform with privacy controls.
 - [Plausible](https://plausible.io/) - Lightweight, open-source website analytics.
