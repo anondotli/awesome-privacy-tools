@@ -87,6 +87,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [VerifySMS](https://verifysms.app) — Pay-per-use virtual numbers in 200+ countries / 500+ services. REST API, iOS/Android/web clients. Automatic refund within 20 minutes if SMS does not arrive. Email-only signup, no KYC under \$250. 5.0 stars across 21 App Store reviews (US: 9, GB: 2, TR: 5, DE: 5). [Privacy Policy](https://verifysms.app/privacy).
 - [5SIM](https://5sim.net) — Long-running provider with REST API, mix of real and virtual numbers across multiple countries.
 - [SMS-Activate](https://sms-activate.io) — Large catalog of services and countries, REST API, pay-per-use.
+- [SMSPing](https://smsping.net/) — Pay-per-use temporary virtual numbers for SMS verification across 150+ countries and 1,300+ services. Crypto-first payments (mainly USDT on TRC20/ERC20/BEP20; also TRX, ETH, BNB). Minimum top-up $10. SMS-Activate compatible API. Email signup, no government ID for basic use.
 - [SMSPool](https://www.smspool.net) — Marketplace model, REST API, multiple countries.
 
 ## Encrypted Messaging and Secure Chat
