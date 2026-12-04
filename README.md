@@ -181,6 +181,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [rclone crypt](https://rclone.org/crypt/) - Encrypted remote storage layer for rclone.
 - [Syncthing](https://syncthing.net/) - Continuous peer-to-peer file synchronization.
 - [VeraCrypt](https://www.veracrypt.fr/) - Disk and container encryption software.
+- [Infinity Vaults](https://www.infinityvaults.com/) - Encrypted iPhone vault for photos, files and passwords that works without an account.
 
 ## Private Cloud Storage, Notes, and Collaboration
 
