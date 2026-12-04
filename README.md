@@ -189,6 +189,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [Ente Photos](https://ente.io/) - End-to-end encrypted photo storage and sharing.
 - [Filen](https://filen.io/) - End-to-end encrypted cloud storage.
 - [Joplin](https://joplinapp.org/) - Open-source notes app with optional end-to-end encryption.
+- [Knovum](https://github.com/madebyzan/knovum) - Notes and knowledge workspace where transcription and AI answers run entirely on your own machine, with local dictation, no account and no cloud upload.
 - [Nextcloud](https://nextcloud.com/) - Self-hostable file sync and collaboration platform.
 - [Notesnook](https://notesnook.com/) - End-to-end encrypted note-taking app.
 - [Plainsay](https://plainsay.app/) - Dictation for macOS that transcribes speech on the device, so voice recordings are not sent to a server.
