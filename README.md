@@ -195,6 +195,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [Proton Drive](https://proton.me/drive) - Encrypted cloud storage from Proton.
 - [qnote](https://github.com/Omibranch/qnote) - Minimal frameless notepad with local-only storage, no telemetry, no cloud. Markdown live preview, real PDF export via Typst, OCR via Tesseract, automatic version history. Available on AUR.
 - [Standard Notes](https://standardnotes.com/) - Encrypted notes app with cross-platform sync.
+- [Stenografista](https://github.com/pantafive/stenografista) - Call recorder for macOS that transcribes, labels speakers and summarizes on the device, so call audio and transcripts stay on the Mac.
 - [Tresorit](https://tresorit.com/) - End-to-end encrypted cloud storage and collaboration.
 
 ## Operating Systems and Device Privacy
