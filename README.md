@@ -113,6 +113,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [Mullvad Browser](https://mullvad.net/en/browser) - Anti-fingerprinting browser built with the Tor Project and usable without Tor.
 - [SearXNG](https://github.com/searxng/searxng) - Self-hostable metasearch engine.
 - [Startpage](https://www.startpage.com/) - Private search engine with proxied search results.
+- [TabGecko](https://tabgecko.com/) - Desktop browser that keeps cookies and local site data separate across Chromium or Firefox profiles for different accounts.
 - [Tor Browser](https://www.torproject.org/download/) - Browser configured to use Tor and reduce fingerprinting.
 - [Whoogle](https://github.com/benbusby/whoogle-search) - Self-hosted private metasearch proxy.
 
