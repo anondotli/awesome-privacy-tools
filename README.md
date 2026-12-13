@@ -129,6 +129,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 ## VPNs, Tor, and Network Privacy
 
+- [Cyber6](https://github.com/6ixbidev/Cyber6-Android) - Open-source Android and Windows client for V2Ray, WireGuard/AmneziaWG and MASQUE with endpoint scanning and Smart Connect.
 - [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy) - Flexible DNS proxy supporting encrypted DNS protocols.
 - [I2P](https://geti2p.net/) - Anonymous overlay network for peer-to-peer services.
 - [IVPN](https://www.ivpn.net/) - VPN provider with privacy-oriented policies and clients.
