@@ -222,6 +222,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 ## Photo, Metadata, and Media Privacy
 
+- [AutoCat Image Compressor](https://autocatsol.com/dev/image-compressor.html) - Compresses JPG, PNG, WebP and GIF images in the browser and removes EXIF location and camera data before download; the file never leaves the tab.
 - [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser) - Android app for removing image metadata.
 - [ExifTool](https://exiftool.org/) - Read, write, and remove metadata from media files.
 - [ImageOptim](https://imageoptim.com/mac) - Image optimizer for macOS that can remove metadata.
