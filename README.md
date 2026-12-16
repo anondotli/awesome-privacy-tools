@@ -229,6 +229,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [MAT2](https://0xacab.org/jvoisin/mat2) - Metadata anonymization toolkit.
 - [PDF Metadata Remover](https://intabtools.com/pdf/pdf-metadata-remover) - Removes author, producer, and XMP metadata from PDF files by rewriting the document in the browser; the file never leaves the tab.
 - [Scrambled Exif](https://gitlab.com/juanitobananas/scrambled-exif) - Android app for removing EXIF metadata before sharing images.
+- [Make Blur](https://make-blur.com/) - Browser-based tool that blurs faces, license plates and sensitive text in photos and videos, with detection done locally on the device.
 
 ## Self-Hosted Privacy Tools
 
