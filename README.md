@@ -229,6 +229,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [MAT2](https://0xacab.org/jvoisin/mat2) - Metadata anonymization toolkit.
 - [PDF Metadata Remover](https://intabtools.com/pdf/pdf-metadata-remover) - Removes author, producer, and XMP metadata from PDF files by rewriting the document in the browser; the file never leaves the tab.
 - [Scrambled Exif](https://gitlab.com/juanitobananas/scrambled-exif) - Android app for removing EXIF metadata before sharing images.
+- [SnapShrink](https://snapshrink-tools.pages.dev) - Browser-only image toolkit that compresses, converts, resizes, crops, pads and watermarks photos, strips EXIF/GPS metadata, and makes 300/600 DPI passport and print-sheet photos without uploading files.
 
 ## Self-Hosted Privacy Tools
 
