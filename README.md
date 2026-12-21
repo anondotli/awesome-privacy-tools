@@ -20,6 +20,7 @@
 - [DNS, Ad Blocking, and Tracker Blocking](#dns-ad-blocking-and-tracker-blocking)
 - [Password Managers, Passkeys, and Authentication](#password-managers-passkeys-and-authentication)
 - [File Encryption and Secure File Sharing](#file-encryption-and-secure-file-sharing)
+- [Document and PDF Privacy](#document-and-pdf-privacy)
 - [Private Cloud Storage, Notes, and Collaboration](#private-cloud-storage-notes-and-collaboration)
 - [Operating Systems and Device Privacy](#operating-systems-and-device-privacy)
 - [Mobile Privacy Tools](#mobile-privacy-tools)
@@ -181,6 +182,10 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [rclone crypt](https://rclone.org/crypt/) - Encrypted remote storage layer for rclone.
 - [Syncthing](https://syncthing.net/) - Continuous peer-to-peer file synchronization.
 - [VeraCrypt](https://www.veracrypt.fr/) - Disk and container encryption software.
+
+## Document and PDF Privacy
+
+- [RedactDock](https://redactdock.104-248-122-142.sslip.io/) - Browser-based PDF redactor that re-renders pages with redactions burned in, leaving the original text and metadata out of the export; files stay on the device and the app works offline after one visit. Free tier for PDFs up to 2 pages, optional one-time Pro license, open source (MIT).
 
 ## Private Cloud Storage, Notes, and Collaboration
 
