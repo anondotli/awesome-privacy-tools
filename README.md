@@ -270,6 +270,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [Simple Opt Out](https://simpleoptout.com/) - Directory of opt-out links for data sharing and marketing programs.
 - [Terms of Service; Didn't Read](https://tosdr.org/) - Summaries and ratings for online terms and privacy policies.
 - [TrustYourWebsite](https://trustyourwebsite.com/) - Automated GDPR and cookie compliance scanner for EU and UK small business websites. Free risk score, €2.50 full report, €9.99 premium multi-page scan.
+- [WeThePurple: what companies may keep after you delete your account](https://wethepurple.org/articles/data-retention-after-deletion) - Explainer on the GDPR right to erasure, its five written exceptions, and why backups are treated differently.
 
 
 ## Cryptography and Security Libraries
