@@ -126,6 +126,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [NoScript](https://noscript.net/) - Fine-grained script blocking for advanced users.
 - [Privacy Badger](https://privacybadger.org/) - Tracker blocker from the Electronic Frontier Foundation.
 - [uBlock Origin](https://github.com/gorhill/uBlock) - Efficient wide-spectrum content blocker.
+- [VPN Leak Guard](https://github.com/ricco020/vpn-leak-guard) - Chrome extension that checks public IP, WebRTC candidates and DNS resolvers to show whether a VPN leaks, with a one-click WebRTC leak block.
 
 ## VPNs, Tor, and Network Privacy
 
