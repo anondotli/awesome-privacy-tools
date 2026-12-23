@@ -257,6 +257,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 ## Privacy Checkers, Breach Monitoring, and Data Removal
 
+- [Anonymflow DNS Leak Test](https://www.anonymflow.com/en/tools/dns-leak-test) - Checks which DNS resolvers answer browser requests, helping users investigate potential DNS leaks.
 - [BrowserLeaks](https://browserleaks.com/) - Browser privacy and fingerprinting test suite.
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - EFF browser tracking and fingerprinting test.
 - [DeleteMe](https://joindeleteme.com/) - Paid service for removing personal data from data broker sites.
