@@ -262,6 +262,8 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [DeleteMe](https://joindeleteme.com/) - Paid service for removing personal data from data broker sites.
 - [DuckDuckGo App Tracking Protection](https://duckduckgo.com/app-tracking-protection) - Android tracker blocking built into DuckDuckGo's browser app.
 - [ExposureCheck](https://github.com/coraaegis/exposurecheck) - Local-first CLI that audits your own Reddit/X export for AI re-identification (mosaic) risk and shows what to generalise or remove. No dossier, no telemetry, bring your own model.
+- [Frame Data-Broker Opt-Out Directory](https://frameprivacy.com/tools/data-brokers) - Searchable directory of data broker and people-search opt-out pages for Canada, the United States, and Europe, with a checklist that stays in the browser.
+- [Frame Leak Test](https://frameprivacy.com/leak-test) - Free browser test that checks for DNS, WebRTC, and IPv6 leaks, fingerprinting exposure, and Global Privacy Control, with no account required.
 - [Have I Been Pwned](https://haveibeenpwned.com/) - Check whether an email address appears in known breaches.
 - [Incogni](https://incogni.com/) - Paid data broker removal service.
 - [JustDeleteMe](https://justdeleteme.xyz/) - Directory of account deletion links and difficulty ratings.
