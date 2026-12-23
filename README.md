@@ -76,10 +76,10 @@ No affiliate links. No paid placement. No fake “best” rankings.
 - [Mailbox.org](https://mailbox.org/) - Privacy-oriented email and office suite.
 - [Mailvelope](https://mailvelope.com/) - Browser extension for OpenPGP email encryption.
 - [Proton Mail](https://proton.me/mail) - Encrypted email service with web, desktop, and mobile apps.
+- [SealedInbox](https://sealedinbox.eu/) - Free GDPR-compliant disposable email inboxes hosted in Germany for software testing and privacy protection without registration.
 - [SimpleLogin](https://simplelogin.io/) - Open-source email alias service for shielding your real email address.
 - [Thexyz](https://www.thexyz.com) - Email hosting service with custom domains, spam filtering, and privacy-focused mailbox management.
 - [Tuta](https://tuta.com/) - Encrypted email, calendar, and contacts service.
-
 ## Anonymous Phone Number Aliases
 
 Receive SMS verification codes without exposing your real phone number — the phone-side counterpart to email aliases above. Useful for signups, 2FA, and account recovery on services that require a phone number.
