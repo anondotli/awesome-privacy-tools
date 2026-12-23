@@ -148,6 +148,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Self-hosted network-wide ad and tracker blocker.
 - [Control D](https://controld.com/) - Configurable DNS filtering and encrypted DNS resolver.
 - [Mullvad DNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls) - Public encrypted DNS with optional blocking profiles.
+- [Net Labs Home](https://protagonistlabs.app/netlabs-home/) - Self-hosted, open-source DNS filter for a home network, with per-device profiles, blocked services and schedules.
 - [NextDNS](https://nextdns.io/) - Configurable DNS filtering and analytics controls.
 - [Pi-hole](https://pi-hole.net/) - Network-wide DNS sinkhole for ads and trackers.
 - [Quad9](https://www.quad9.net/) - Security-focused recursive DNS resolver.
