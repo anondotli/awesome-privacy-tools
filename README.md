@@ -140,6 +140,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [Proton VPN](https://protonvpn.com/) - VPN service from Proton with open-source apps.
 - [Snowflake](https://snowflake.torproject.org/) - Tor pluggable transport that helps people bypass censorship.
 - [Tor Project](https://www.torproject.org/) - Onion-routing network for stronger anonymity.
+- [URnetwork](https://ur.io/) - Open-source, decentralized VPN whose traffic exits through members' devices.
 - [WireGuard](https://www.wireguard.com/) - Modern VPN protocol and software.
 
 ## DNS, Ad Blocking, and Tracker Blocking
