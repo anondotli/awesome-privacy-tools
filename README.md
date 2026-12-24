@@ -254,6 +254,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [PostHog](https://posthog.com/) - Product analytics suite with self-hosting support.
 - [Swetrix](https://swetrix.com/) - Privacy-focused analytics and monitoring platform.
 - [Umami](https://umami.is/) - Simple, open-source, privacy-focused web analytics.
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based tools for cleaning, merging, and converting CSV, Excel, Parquet, and SQLite files, with no signup.
 
 ## Privacy Checkers, Breach Monitoring, and Data Removal
 
