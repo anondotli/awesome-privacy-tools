@@ -175,6 +175,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [anon.li Drop](https://anon.li/drop) - End-to-end encrypted file sharing with browser-side encryption, expiry, password protection, and download limits.
 - [Cryptomator](https://cryptomator.org/) - Client-side encryption for cloud storage.
 - [gocryptfs](https://github.com/rfjakob/gocryptfs) - Encrypted overlay filesystem for Linux and macOS.
+- - [Zib](https://zib.botvow.org/) - Free vault with no account that encrypts a letter and small files in the browser, with optional 2-of-4 Shamir shares for family access.
 - [Magic Wormhole](https://magic-wormhole.readthedocs.io/) - Securely transfer files and text between computers.
 - [OnionShare](https://onionshare.org/) - Private file sharing through Tor onion services.
 - [Picocrypt](https://github.com/Picocrypt/Picocrypt) - Small file encryption tool designed for simplicity.
