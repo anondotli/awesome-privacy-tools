@@ -181,6 +181,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [rclone crypt](https://rclone.org/crypt/) - Encrypted remote storage layer for rclone.
 - [Syncthing](https://syncthing.net/) - Continuous peer-to-peer file synchronization.
 - [VeraCrypt](https://www.veracrypt.fr/) - Disk and container encryption software.
+- [Zib](https://zib.botvow.org/) - Free vault with no account that encrypts a letter and small files in the browser, with optional 2-of-4 Shamir shares for family access.
 
 ## Private Cloud Storage, Notes, and Collaboration
 
