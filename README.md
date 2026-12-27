@@ -72,7 +72,7 @@ No affiliate links. No paid placement. No fake “best” rankings.
 - [DuckDuckGo Email Protection](https://duckduckgo.com/email/) - Email forwarding service that removes common trackers.
 - [Firefox Relay](https://relay.firefox.com/) - Email masks from Mozilla for hiding your real address.
 - [Forward Email](https://forwardemail.net/) - Open-source email forwarding service with custom domain support.
-- [humm.to](https://humm.to/email) - Free email at mail.humm.to with hybrid post-quantum TLS (X25519 + ML-KEM-768), encrypted storage, no phone number at signup, and no ads.
+- [humm.to](https://humm.to/email) - Free encrypted email at mail.humm.to with burnable aliases, no phone number required at signup, and no ads.
 - [Mailfence](https://mailfence.com/) - Private email, calendar, contacts, and document service with OpenPGP support.
 - [Mailbox.org](https://mailbox.org/) - Privacy-oriented email and office suite.
 - [Mailvelope](https://mailvelope.com/) - Browser extension for OpenPGP email encryption.
@@ -189,7 +189,6 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [CryptPad](https://cryptpad.org/) - End-to-end encrypted collaborative office suite.
 - [Ente Photos](https://ente.io/) - End-to-end encrypted photo storage and sharing.
 - [Filen](https://filen.io/) - End-to-end encrypted cloud storage.
-- [humm.to Pages](https://humm.to/pages) - Zero-knowledge encrypted pages for notes, checklists and files, with no account; the key stays in the link fragment.
 - [Joplin](https://joplinapp.org/) - Open-source notes app with optional end-to-end encryption.
 - [Nextcloud](https://nextcloud.com/) - Self-hostable file sync and collaboration platform.
 - [Notesnook](https://notesnook.com/) - End-to-end encrypted note-taking app.
