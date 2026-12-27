@@ -72,6 +72,7 @@ No affiliate links. No paid placement. No fake “best” rankings.
 - [DuckDuckGo Email Protection](https://duckduckgo.com/email/) - Email forwarding service that removes common trackers.
 - [Firefox Relay](https://relay.firefox.com/) - Email masks from Mozilla for hiding your real address.
 - [Forward Email](https://forwardemail.net/) - Open-source email forwarding service with custom domain support.
+- [humm.to](https://humm.to/email) - Free encrypted email at mail.humm.to with burnable aliases, no phone number required at signup, and no ads.
 - [Mailfence](https://mailfence.com/) - Private email, calendar, contacts, and document service with OpenPGP support.
 - [Mailbox.org](https://mailbox.org/) - Privacy-oriented email and office suite.
 - [Mailvelope](https://mailvelope.com/) - Browser extension for OpenPGP email encryption.
