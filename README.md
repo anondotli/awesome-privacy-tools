@@ -129,6 +129,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 ## VPNs, Tor, and Network Privacy
 
+- [Carbon](https://sinamp00.github.io/Carbon/) - Open-source Android VPN client for restricted networks with built-in connection options, custom server imports, and per-app routing.
 - [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy) - Flexible DNS proxy supporting encrypted DNS protocols.
 - [I2P](https://geti2p.net/) - Anonymous overlay network for peer-to-peer services.
 - [IVPN](https://www.ivpn.net/) - VPN provider with privacy-oriented policies and clients.
