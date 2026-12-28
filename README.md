@@ -93,6 +93,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 - [Briar](https://briarproject.org/) - Peer-to-peer messaging designed for censorship resistance and offline scenarios.
 - [Element](https://element.io/) - Matrix client for end-to-end encrypted personal and team chat.
+- [Ephemeral Chat](https://ephemeral.nexuslink.gg/) - Browser chat that pairs two people directly over WebRTC DataChannels, uses WebCrypto X25519 key exchange with AES-256-GCM, needs no account, and stores no messages on a server.
 - [Jami](https://jami.net/) - Peer-to-peer voice, video, and messaging app.
 - [Matrix](https://matrix.org/) - Open protocol for decentralized, end-to-end encrypted communication.
 - [Molly](https://molly.im/) - Hardened Android client based on Signal.
