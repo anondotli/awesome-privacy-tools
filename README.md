@@ -106,6 +106,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 - [Brave](https://brave.com/) - Chromium-based browser with built-in tracker blocking and privacy features.
 - [Brave Search](https://search.brave.com/) - Search engine with an independent index and privacy-focused defaults.
+- [Donut Browser](https://donutbrowser.com/) - Open-source anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account or telemetry.
 - [DuckDuckGo](https://duckduckgo.com/) - Private search engine with tracker-blocking browser apps.
 - [Firefox](https://www.mozilla.org/firefox/) - Open-source browser with strong extension support and privacy controls.
 - [Kagi](https://kagi.com/) - Paid search engine with personalization controls and no ad-funded model.
