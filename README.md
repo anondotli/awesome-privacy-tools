@@ -287,6 +287,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 ## Privacy Guides and Learning Tools
 
+- [Altworthy](https://altworthy.com/) - Check who owns alternatives to Big Tech apps and whether you can host them yourself.
 - [Data Detox Kit](https://datadetoxkit.org/) - Step-by-step privacy exercises for everyday users.
 - [Digital Defense Fund Guides](https://digitaldefensefund.org/ddf-guides/) - Security and privacy guides for reproductive rights and advocacy contexts.
 - [Electronic Frontier Foundation](https://www.eff.org/) - Digital rights organization covering privacy, free expression, and surveillance.
