@@ -91,6 +91,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 ## Encrypted Messaging and Secure Chat
 
+- [Alook](https://alook.ai) - Open-source (Apache-2.0), self-hostable team and community chat platform where local AI coding agents run on your own computer so repositories, git auth, and credentials stay local.
 - [Briar](https://briarproject.org/) - Peer-to-peer messaging designed for censorship resistance and offline scenarios.
 - [Element](https://element.io/) - Matrix client for end-to-end encrypted personal and team chat.
 - [Jami](https://jami.net/) - Peer-to-peer voice, video, and messaging app.
