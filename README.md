@@ -125,6 +125,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [LocalCDN](https://www.localcdn.org/) - Emulates common content delivery networks locally.
 - [NoScript](https://noscript.net/) - Fine-grained script blocking for advanced users.
 - [Privacy Badger](https://privacybadger.org/) - Tracker blocker from the Electronic Frontier Foundation.
+- [Tracewall](https://github.com/aakashpatel1995/tracewall) - Open-source ad and tracker blocker for Chrome that shows which companies tracked you, with all data kept on the device.
 - [uBlock Origin](https://github.com/gorhill/uBlock) - Efficient wide-spectrum content blocker.
 
 ## VPNs, Tor, and Network Privacy
