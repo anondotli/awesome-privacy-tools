@@ -242,6 +242,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [Nextcloud](https://nextcloud.com/) - Self-hosted file sync, calendar, contacts, and collaboration platform.
 - [Pi-hole](https://pi-hole.net/) - Network-wide DNS sinkhole for ads and trackers.
 - [SearXNG](https://github.com/searxng/searxng) - Self-hosted private metasearch engine.
+- [tapdesk-relay](https://github.com/wangyanshang/tapdesk-relay) - MIT-licensed zero-knowledge WebSocket signaling and ciphertext relay (Curve25519 + AES-256-GCM) deployable on Cloudflare Workers Durable Objects or Go/Docker for private remote desktop and AI agent access.
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) - Lightweight self-hosted Bitwarden-compatible server.
 - [Whoogle](https://github.com/benbusby/whoogle-search) - Self-hosted private search proxy.
 
