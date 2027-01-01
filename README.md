@@ -130,6 +130,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 ## VPNs, Tor, and Network Privacy
 
 - [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy) - Flexible DNS proxy supporting encrypted DNS protocols.
+- [EntoWire](https://entowire.com/) - Self-hosted WireGuard mesh VPN that lets operators verify administrator-signed ledger changes on their devices.
 - [I2P](https://geti2p.net/) - Anonymous overlay network for peer-to-peer services.
 - [IVPN](https://www.ivpn.net/) - VPN provider with privacy-oriented policies and clients.
 - [Lokinet](https://lokinet.org/) - Onion-routed network for private browsing and service access.
