@@ -219,6 +219,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [RethinkDNS](https://rethinkdns.com/) - DNS, firewall, and anti-censorship app for Android.
 - [Shelter](https://gitea.angry.im/PeterCxy/Shelter) - Android work-profile isolation tool.
 - [TrackerControl](https://trackercontrol.org/) - Android app for monitoring and blocking tracking.
+- [NoIDeSim](https://www.noidesim.com/) - Data-only travel eSIM for 180+ countries bought without ID, account or email; pay with Monero, other crypto or Telegram Stars. Tor mirror available.
 
 ## Photo, Metadata, and Media Privacy
 
