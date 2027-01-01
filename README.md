@@ -186,6 +186,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 
 - [Anytype](https://anytype.io/) - Local-first, end-to-end encrypted workspace for notes and knowledge management.
 - [CryptPad](https://cryptpad.org/) - End-to-end encrypted collaborative office suite.
+- [DailyVox](https://getdailyvox.com/) - Voice journal for iPhone, iPad and Android that transcribes entries on the device, with no account and no server.
 - [Ente Photos](https://ente.io/) - End-to-end encrypted photo storage and sharing.
 - [Filen](https://filen.io/) - End-to-end encrypted cloud storage.
 - [Joplin](https://joplinapp.org/) - Open-source notes app with optional end-to-end encryption.
