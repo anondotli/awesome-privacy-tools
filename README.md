@@ -258,6 +258,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 ## Privacy Checkers, Breach Monitoring, and Data Removal
 
 - [BrowserLeaks](https://browserleaks.com/) - Browser privacy and fingerprinting test suite.
+- [CellCurtain Local](https://jain992.github.io/sheetshield-local/) - Experimental offline CSV/XLSX data minimization; masks recognized identifiers and produces a separate review copy requiring human inspection.
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - EFF browser tracking and fingerprinting test.
 - [DeleteMe](https://joindeleteme.com/) - Paid service for removing personal data from data broker sites.
 - [DuckDuckGo App Tracking Protection](https://duckduckgo.com/app-tracking-protection) - Android tracker blocking built into DuckDuckGo's browser app.
