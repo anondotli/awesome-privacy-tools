@@ -188,6 +188,7 @@ Receive SMS verification codes without exposing your real phone number — the p
 - [CryptPad](https://cryptpad.org/) - End-to-end encrypted collaborative office suite.
 - [Ente Photos](https://ente.io/) - End-to-end encrypted photo storage and sharing.
 - [Filen](https://filen.io/) - End-to-end encrypted cloud storage.
+- [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop with direct end-to-end encrypted LAN and Tailscale sessions, requiring no account or cloud relay.
 - [Joplin](https://joplinapp.org/) - Open-source notes app with optional end-to-end encryption.
 - [Nextcloud](https://nextcloud.com/) - Self-hostable file sync and collaboration platform.
 - [Notesnook](https://notesnook.com/) - End-to-end encrypted note-taking app.
